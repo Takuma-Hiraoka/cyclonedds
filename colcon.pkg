@@ -1,3 +1,6 @@
 {
-  "cmake-args": [ "-DBUILD_IDLC=AUTO" ]
+  "cmake-args": [
+    "-DBUILD_IDLC=AUTO",
+    "-DCMAKE_EXE_LINKER_FLAGS=-Wl,--disable-new-dtags"
+  ]
 }
